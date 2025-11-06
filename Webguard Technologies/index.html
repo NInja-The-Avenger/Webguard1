@@ -1,0 +1,209 @@
+<!--
+WEBGUARD TECHNOLOGIES - Single-file website
+Place this file in a folder with your logo image named: logo.png
+Open this file in a browser to preview. Replace content as needed.
+Designed: Marvel-inspired (Spider-Man vibes) with dark-blue + red accents
+-->
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WEBGUARD Technologies</title>
+  <style>
+    :root{
+      --bg:#071a2b; /* deep navy */
+      --accent:#d62828; /* vivid red */
+      --cyan:#00bfff; /* electric cyan */
+      --silver:#c6d4df;
+      --card:#0f2a3f;
+      --glass: rgba(255,255,255,0.04);
+      --maxw:1100px;
+      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      color-scheme: dark;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,var(--bg),#021024);color:var(--silver);line-height:1.45}
+    .wrap{max-width:var(--maxw);margin:32px auto;padding:24px}
+
+    /* header */
+    header{display:flex;align-items:center;gap:18px}
+    .logo{width:92px;height:92px;border-radius:50%;overflow:hidden;box-shadow:0 6px 18px rgba(0,0,0,0.6);border:4px solid rgba(255,255,255,0.04);background:linear-gradient(180deg,#0b1623,#081226)}
+    .logo img{width:100%;height:100%;object-fit:contain;display:block}
+    .brand{flex:1}
+    .brand h1{margin:0;font-size:28px;letter-spacing:2px;color:var(--cyan)}
+    .brand p{margin:4px 0 0;color:#ffd88c;font-weight:600}
+    nav{display:flex;gap:12px}
+    nav a{color:var(--silver);text-decoration:none;padding:8px 12px;border-radius:8px;font-weight:600}
+    nav a:hover{background:var(--glass);color:#fff}
+
+    /* hero */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;margin-top:28px}
+    .hero-card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:28px;border-radius:14px;border:1px solid rgba(255,255,255,0.03)}
+    .hero h2{font-size:36px;margin:0;color:#fff}
+    .hero p{margin:14px 0 18px;color:var(--silver)}
+    .cta{display:flex;gap:12px}
+    .btn{padding:12px 16px;border-radius:10px;background:var(--accent);color:white;border:none;cursor:pointer;font-weight:700}
+    .btn.secondary{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--cyan)}
+
+    /* features */
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.02));padding:16px;border-radius:10px;border:1px solid rgba(255,255,255,0.03)}
+    .card h3{margin:0 0 8px;color:var(--cyan)}
+
+    /* sections */
+    section{margin-top:36px}
+    section h2{font-size:26px;margin:0 0 12px;color:var(--cyan)}
+
+    /* timeline / growth */
+    .growth{display:flex;gap:18px;align-items:center}
+    .growth .bar{flex:1;height:12px;background:rgba(255,255,255,0.04);border-radius:8px;position:relative}
+    .growth .bar span{display:block;height:100%;background:linear-gradient(90deg,var(--cyan),#4ad1ff);border-radius:8px}
+    .stats{display:flex;gap:18px;margin-top:12px}
+    .stat{padding:12px;background:rgba(255,255,255,0.02);border-radius:8px;min-width:120px;text-align:center}
+    .stat strong{display:block;font-size:22px;color:#fff}
+
+    /* testimonials */
+    .testi{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .quote{background:rgba(255,255,255,0.02);padding:12px;border-radius:10px}
+
+    /* footer */
+    footer{margin-top:40px;padding:18px;border-top:1px solid rgba(255,255,255,0.03);display:flex;justify-content:space-between;align-items:center}
+
+    /* responsive */
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr}
+      .grid{grid-template-columns:1fr 1fr}
+      header{flex-wrap:wrap}
+      nav{order:3;width:100%;justify-content:center}
+    }
+    @media (max-width:560px){
+      .grid{grid-template-columns:1fr}
+    }
+
+    /* small decoration: web-lines */
+    .web-decoration{position:absolute;right:20px;top:20px;opacity:0.06;width:240px}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo"><img src="X:\ChatGPT Image Nov 4, 2025, 10_32_09 PM.png" alt="WEBGUARD logo"></div>
+      <div class="brand">
+        <h1>WEBGUARD TECHNOLOGIES</h1>
+        <p>We weave your digital safety</p>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#rd">R&amp;D</a>
+        <a href="#growth">Growth</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-card">
+          <h2>Defending the Digital Realm</h2>
+          <p>WEBGUARD Technologies protects businesses and individuals from cyber threats using AI-driven detection, proactive monitoring and expert security practices. Inspired by the agility of a web — precise, resilient, protective.</p>
+          <div class="cta">
+            <button class="btn">Get a Free Audit</button>
+            <button class="btn secondary" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Contact Us</button>
+          </div>
+
+          <div class="grid" style="margin-top:20px">
+            <div class="card"><h3>AI Threat Detection</h3><p>Machine learning models that detect anomalous behavior and new malware.</p></div>
+            <div class="card"><h3>Cloud & Network Security</h3><p>End-to-end protection for servers, APIs, and cloud assets.</p></div>
+            <div class="card"><h3>Ethical Hacking</h3><p>Pen tests and vulnerability assessment to secure systems the right way.</p></div>
+          </div>
+        </div>
+
+        <div style="padding:8px 18px;border-radius:14px;background:linear-gradient(180deg,#041226,#082736);border:1px solid rgba(255,255,255,0.03)">
+          <img src="X:\ChatGPT Image Nov 4, 2025, 10_32_09 PM.png" alt="logo" style="width:100%;height:auto;border-radius:12px;display:block;margin-bottom:12px">
+          <div style="padding:10px;border-radius:10px;background:rgba(255,255,255,0.02)">
+            <strong style="color:var(--cyan);display:block">WebGuard AI Suite (Beta)</strong>
+            <p style="margin:8px 0 0;color:var(--silver)">Self-learning engine that auto-updates defenses based on global threat feeds.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="about">
+        <h2>About Us</h2>
+        <p>WebGuard Technologies began as a college project focused on cybersecurity awareness and quickly evolved into a concept for a proactive cyber defense company. We combine research, real-world testing and educational outreach to create a safer online world.</p>
+      </section>
+
+      <section id="services">
+        <h2>Our Services</h2>
+        <div class="grid">
+          <div class="card"><h3>Website Security Audits</h3><p>Comprehensive scans and remediation plans for web platforms.</p></div>
+          <div class="card"><h3>AI-Based Malware Detection</h3><p>Detects polymorphic and zero-day threats using behavior analysis.</p></div>
+          <div class="card"><h3>Data Encryption & Recovery</h3><p>Secure data-at-rest and recovery solutions to minimize downtime.</p></div>
+          <div class="card"><h3>Cloud & Network Protection</h3><p>Scalable protections for cloud-hosted services and internal networks.</p></div>
+          <div class="card"><h3>Phishing & Malware Prevention</h3><p>User-awareness tools and automated filters to block common attacks.</p></div>
+          <div class="card"><h3>Training & Workshops</h3><p>Ethical hacking and cyber hygiene sessions for students and businesses.</p></div>
+        </div>
+      </section>
+
+      <section id="rd">
+        <h2>Research &amp; Development</h2>
+        <p>Our technical team experiments with intrusion detection systems, adversarial ML research, and predictive analytics. We collaborate with academic partners to validate models and run red-team/blue-team exercises.</p>
+      </section>
+
+      <section id="growth">
+        <h2>Our Growth</h2>
+        <div class="growth">
+          <div style="width:180px;text-align:center">
+            <svg width="120" height="120" viewBox="0 0 24 24" fill="none" style="opacity:0.18">
+              <path d="M2 20 L10 4 L14 12 L22 2" stroke="#00bfff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <div style="flex:1">
+            <div class="bar"><span style="width:60%"></span></div>
+            <div class="stats">
+              <div class="stat"><strong>50+</strong> clients</div>
+              <div class="stat"><strong>300+</strong> students trained</div>
+              <div class="stat"><strong>10+</strong> workshops</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="testimonials">
+        <h2>What Clients Say</h2>
+        <div class="testi">
+          <div class="quote">“WebGuard secured our platform in under a week — highly recommended.” <br/><strong>- TechNova Solutions</strong></div>
+          <div class="quote">“Their AI defense caught a breach we missed. Reliable team and fast response.” <br/><strong>- DigitalCore Pvt Ltd</strong></div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <h2>Contact Us</h2>
+        <p>For audits, training, or partnerships — reach out to us.</p>
+        <form onsubmit="event.preventDefault();alert('Thanks! Replace this with your backend.')" style="display:flex;flex-direction:column;gap:8px;max-width:420px">
+          <input placeholder="Name" style="padding:12px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:var(--silver)" />
+          <input placeholder="Email" style="padding:12px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:var(--silver)" />
+          <textarea placeholder="Message" rows="4" style="padding:12px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:var(--silver)"></textarea>
+          <div style="display:flex;gap:8px">
+            <button class="btn" type="submit">Send Message</button>
+            <button class="btn secondary" type="button" onclick="window.location='#'">Request Audit</button>
+          </div>
+        </form>
+      </section>
+
+    </main>
+
+    <footer>
+      <div>© <strong>WEBGUARD Technologies</strong> • Guarding the Web. Powering the Future.</div>
+      <div style="opacity:0.9">contact@webguardtech.in</div>
+    </footer>
+
+  </div>
+
+  <script>
+    // Smooth scroll for nav links
+    document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();document.querySelector(a.getAttribute('href')).scrollIntoView({behavior:'smooth'})}));
+  </script>
+</body>
+</html>
